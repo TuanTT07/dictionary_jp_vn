@@ -1,0 +1,5 @@
+D:/Inter_MDE/Project/JapaneseDictionary/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/CMakeFiles/JapaneseDictionary.dir
+D:/Inter_MDE/Project/JapaneseDictionary/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/CMakeFiles/edit_cache.dir
+D:/Inter_MDE/Project/JapaneseDictionary/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/CMakeFiles/rebuild_cache.dir
+D:/Inter_MDE/Project/JapaneseDictionary/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/CMakeFiles/JapaneseDictionary_autogen_timestamp_deps.dir
+D:/Inter_MDE/Project/JapaneseDictionary/build/Desktop_Qt_6_11_1_MinGW_64_bit_Debug/CMakeFiles/JapaneseDictionary_autogen.dir

@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+74bd719e5a07194c6b12eeea783e920f CMakeFiles/JapaneseDictionary_autogen
+a4e76986f3cdcf408a70e9438f9b983c JapaneseDictionary_autogen/timestamp

@@ -1,0 +1,3 @@
+D:\App\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\JapaneseDictionary.dir/objects.a
+D:\App\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\JapaneseDictionary.dir/objects.a @CMakeFiles\JapaneseDictionary.dir\objects1.rsp
+D:\App\Qt\Tools\mingw1310_64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\JapaneseDictionary.dir/objects.a -Wl,--no-whole-archive -o JapaneseDictionary.exe -Wl,--out-implib,libJapaneseDictionary.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\JapaneseDictionary.dir\linkLibs.rsp
